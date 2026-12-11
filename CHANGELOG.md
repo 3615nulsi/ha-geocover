@@ -3,7 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [0.5.0] - unreleased
+## [0.5.1] - 2026-12-11
+
+### Fixed
+- The tracker no longer exposes a `battery_level` attribute, deprecated by Home Assistant
+  (removed in 2027.7). Use the **Battery** sensor instead, for instance in map or tile cards.
+
+## [0.5.0] - 2026-11-23
 
 ### Added
 - **Rides** calendar: every recorded ride, including those before the installation.

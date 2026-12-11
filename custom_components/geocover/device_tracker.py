@@ -53,11 +53,6 @@ class GeocoverTracker(GeocoverEntity, TrackerEntity):
         return loc.lon if loc else None
 
     @property
-    def battery_level(self) -> int | None:
-        """Return the battery level of the bike, shown on the map."""
-        return self.bike_data.bike.battery_percentage
-
-    @property
     def entity_picture(self) -> str | None:
         """Return the photo of the bike model provided by the app."""
         data = self.coordinator.data.get(self.bike_id)
