@@ -18,7 +18,7 @@ trajets que vous avez faits avec.
 
 ## ✨ Ce que ça apporte
 
-- 🗺️ **Le vélo sur votre carte**, avec sa photo et son niveau de batterie
+- 🗺️ **Le vélo sur votre carte**, avec sa photo
 - 🔋 **Batterie, autonomie et charge** : savoir quand brancher, et quand débrancher
 - 🏁 **Une notification à la fin de chaque trajet**, avec distance, durée et dénivelé
 - 📅 **Un calendrier de tous vos trajets**, même ceux d'avant l'installation
@@ -68,7 +68,7 @@ d'office ; les plus techniques sont créées désactivées, et s'activent depuis
 
 | Entité | Ce qu'elle indique |
 |---|---|
-| 📍 *(nom de votre vélo)* | Position sur la carte, avec photo et batterie. Compatible avec les zones |
+| 📍 *(nom de votre vélo)* | Position sur la carte, avec la photo du vélo. Compatible avec les zones |
 | 🔋 Batterie | Niveau de batterie (%) |
 | 🛣️ Autonomie | Autonomie estimée (km) |
 | 🔢 Odomètre | Distance totale (km) |

@@ -41,7 +41,6 @@
 # name: test_snapshot[device_tracker.velo_test-state]
   StateSnapshot({
     'attributes': ReadOnlyDict({
-      'battery_level': 65,
       <EntityStateAttribute.ENTITY_PICTURE: 'entity_picture'>: 'https://img.example/bike.jpg',
       <EntityStateAttribute.FRIENDLY_NAME: 'friendly_name'>: 'Vélo test',
       'geofences': list([

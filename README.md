@@ -18,7 +18,7 @@ ever done with it.
 
 ## ✨ What you get
 
-- 🗺️ **The bike on your map**, with its photo and battery level
+- 🗺️ **The bike on your map**, with its photo
 - 🔋 **Battery, range and charging state**: know when to plug in, and when to unplug
 - 🏁 **A notification at the end of each ride**, with distance, time and climb
 - 📅 **A calendar of all your rides**, including the ones from before you installed this
@@ -66,7 +66,7 @@ more technical ones are created disabled, and you can turn them on from the devi
 
 | Entity | What it tells you |
 |---|---|
-| 📍 *(your bike's name)* | Position on the map, with photo and battery. Works with zones |
+| 📍 *(your bike's name)* | Position on the map, with the bike's photo. Works with zones |
 | 🔋 Battery | Battery level (%) |
 | 🛣️ Range | Estimated range (km) |
 | 🔢 Odometer | Total distance (km) |
