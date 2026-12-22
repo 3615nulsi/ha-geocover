@@ -30,6 +30,7 @@
     "abort": {
       "already_configured": "Questo account è già configurato.",
       "cannot_connect": "Impossibile raggiungere i server Geocover.",
+      "no_bikes": "Nessuna bici trovata nell'app Decathlon Geocover per questo account. Le bici che usano l'app Decathlon Mobility, come la LD 940 E, non sono supportate.",
       "reauth_successful": "Nuova autenticazione riuscita.",
       "wrong_account": "Hai effettuato l'accesso con un account diverso da quello configurato.",
       "unknown": "Errore imprevisto."
