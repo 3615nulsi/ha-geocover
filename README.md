@@ -52,8 +52,13 @@ Assistant will ask you to sign in again the same way.
 
 ## 🚴 Supported bikes
 
-Any bike with a GPS tracker that appears in the *Decathlon Geocover* app (formerly
-*Decathlon Mobility*). It runs every day on an **Elops LD 920 E**.
+Any bike with a GPS tracker that appears in the *Decathlon Geocover* app. It runs every day
+on an **Elops LD 920 E**.
+
+Bikes that use the current *Decathlon Mobility* app (formerly *Decathlon Ride*), such as the
+**LD 940 E**, are **not supported**: they rely on a different service, even though the
+Decathlon account is the same.
+
 Got another model? [Tell me if it works](https://github.com/3615nulsi/ha-geocover/issues/new?template=new_bike.yml).
 
 ## 🧭 What shows up in Home Assistant

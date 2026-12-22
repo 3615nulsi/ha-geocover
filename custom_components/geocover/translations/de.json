@@ -30,6 +30,7 @@
     "abort": {
       "already_configured": "Dieses Konto ist bereits eingerichtet.",
       "cannot_connect": "Die Geocover-Server sind nicht erreichbar.",
+      "no_bikes": "Für dieses Konto wurde in der App Decathlon Geocover kein Fahrrad gefunden. Fahrräder, die die App Decathlon Mobility verwenden, wie das LD 940 E, werden nicht unterstützt.",
       "reauth_successful": "Erneute Anmeldung erfolgreich.",
       "wrong_account": "Sie haben sich mit einem anderen als dem eingerichteten Konto angemeldet.",
       "unknown": "Unerwarteter Fehler."

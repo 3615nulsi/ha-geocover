@@ -30,6 +30,7 @@
     "abort": {
       "already_configured": "Dit account is al geconfigureerd.",
       "cannot_connect": "Kan de Geocover-servers niet bereiken.",
+      "no_bikes": "Er is voor dit account geen fiets gevonden in de app Decathlon Geocover. Fietsen die de app Decathlon Mobility gebruiken, zoals de LD 940 E, worden niet ondersteund.",
       "reauth_successful": "Opnieuw aanmelden gelukt.",
       "wrong_account": "Je hebt je aangemeld met een ander account dan het geconfigureerde.",
       "unknown": "Onverwachte fout."

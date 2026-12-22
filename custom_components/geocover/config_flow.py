@@ -85,6 +85,10 @@ class GeocoverConfigFlow(ConfigFlow, domain=DOMAIN):
                     self._login, user_input[CONF_REDIRECT_URL]
                 )
                 user = await self._client.async_get_user()
+                # An existing entry may sign in again, even without any bike left.
+                has_bikes = self.source == SOURCE_REAUTH or bool(
+                    await self._client.async_get_bikes()
+                )
             except GeocoverLoginError as err:
                 LOGGER.debug("Sign-in rejected: %s", err)
                 errors["base"] = "invalid_url"
@@ -102,6 +106,8 @@ class GeocoverConfigFlow(ConfigFlow, domain=DOMAIN):
                         self._get_reauth_entry(), data_updates=data
                     )
                 self._abort_if_unique_id_configured()
+                if not has_bikes:
+                    return self.async_abort(reason="no_bikes")
                 return self.async_create_entry(
                     title=user.name or user.username, data=data
                 )
