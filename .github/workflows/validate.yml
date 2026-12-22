@@ -89,6 +89,10 @@ jobs:
             fi
           else
             pip install -r requirements_test.txt -r requirements_manifest.txt
+            # pip only sees a lower bound on habluetooth: install the version pinned
+            # by Home Assistant, as the test plugin may break on newer ones.
+            constraints=$(python -c "import homeassistant, pathlib; print(pathlib.Path(homeassistant.__file__).parent / 'package_constraints.txt')")
+            pip install -c "$constraints" habluetooth
           fi
           pip list | grep -iE "^(homeassistant|pytest-homeassistant-custom-component|pygeocover) "
       - name: Run tests
