@@ -3,6 +3,13 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Changed
+- Signing in with an account that has no bike in the Geocover app now stops with a clear
+  message, instead of adding an empty integration.
+- Documentation: bikes of the Decathlon Mobility app, such as the LD 940 E, are not supported.
+
 ## [0.5.1] - 2026-12-11
 
 ### Fixed

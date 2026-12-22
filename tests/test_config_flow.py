@@ -99,6 +99,33 @@ async def test_already_configured(
     assert result["reason"] == "already_configured"
 
 
+async def test_no_bikes(hass: HomeAssistant, aioclient_mock) -> None:
+    """An account without any Geocover bike is not added."""
+    mock_api(aioclient_mock, payloads={"bike": []})
+    result = await _start(hass)
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {CONF_REDIRECT_URL: _whoops_url(result)}
+    )
+    assert result["type"] is FlowResultType.ABORT
+    assert result["reason"] == "no_bikes"
+    assert not hass.config_entries.async_entries(DOMAIN)
+
+
+async def test_reauth_without_bikes(
+    hass: HomeAssistant, aioclient_mock, config_entry
+) -> None:
+    """An existing entry can sign in again even if its bikes are gone."""
+    config_entry.add_to_hass(hass)
+    mock_api(aioclient_mock, payloads={"bike": []})
+    result = await config_entry.start_reauth_flow(hass)
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {CONF_REDIRECT_URL: _whoops_url(result)}
+    )
+    assert result["type"] is FlowResultType.ABORT
+    assert result["reason"] == "reauth_successful"
+    await hass.async_block_till_done()
+
+
 async def test_reauth(hass: HomeAssistant, aioclient_mock, config_entry) -> None:
     config_entry.add_to_hass(hass)
     mock_api(aioclient_mock)

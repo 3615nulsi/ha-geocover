@@ -54,8 +54,13 @@ Assistant vous demandera de vous reconnecter de la même façon.
 
 ## 🚴 Vélos compatibles
 
-Tout vélo équipé d'un traceur GPS qui apparaît dans l'application *Decathlon Geocover*
-(anciennement *Decathlon Mobility*). L'intégration tourne tous les jours sur un **Elops LD 920 E**.
+Tout vélo équipé d'un traceur GPS qui apparaît dans l'application *Decathlon Geocover*.
+L'intégration tourne tous les jours sur un **Elops LD 920 E**.
+
+Les vélos qui utilisent l'application actuelle *Decathlon Mobility* (anciennement
+*Decathlon Ride*), comme le **LD 940 E**, ne sont **pas pris en charge** : ils dépendent d'un
+autre service, même si le compte Decathlon est le même.
+
 Un autre modèle ? [Dites-moi si ça marche](https://github.com/3615nulsi/ha-geocover/issues/new?template=new_bike.yml).
 
 ## 🧭 Ce qui apparaît dans Home Assistant
